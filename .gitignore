@@ -13,3 +13,18 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Built artifacts
+*.apk
+*.aab
+*.dex
+
+# Signing — never commit keys
+*.jks
+*.keystore
+keystore.properties
+
+# LiteRT models — too large for git
+*.tflite
+*.lite
+app/src/main/assets/models/
